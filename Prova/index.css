@@ -1,0 +1,145 @@
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#f5f5f5;
+}
+
+
+
+.topbar{
+width:1100px;
+margin:auto;
+display:flex;
+align-items:center;
+padding:10px 0;
+}
+
+.assine{
+background:#d40000;
+color:white;
+border:none;
+padding:6px 12px;
+margin-right:20px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.menu-topo a{
+text-decoration:none;
+color:#777;
+margin-right:15px;
+font-size:13px;
+}
+
+
+
+.logo-area{
+width:1100px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-top:1px solid #ddd;
+padding:10px 0;
+}
+
+.logo{
+width:200px;
+}
+
+.info{
+text-align:right;
+font-size:12px;
+color:#666;
+}
+
+.redes a{
+margin-left:10px;
+text-decoration:none;
+color:#777;
+}
+
+
+
+.titulo{
+width:1100px;
+margin:20px auto;
+color:#c40000;
+font-size:28px;
+}
+
+
+
+.noticias{
+width:1100px;
+margin:auto;
+display:grid;
+grid-template-columns:2fr 1fr 1fr;
+gap:20px;
+}
+
+.noticia-grande img{
+width:100%;
+}
+
+.faixa{
+background:#d40000;
+color:white;
+padding:10px;
+font-size:14px;
+}
+
+.noticia img{
+width:100%;
+}
+
+.noticia p{
+font-size:14px;
+color: #d40000;
+}
+
+
+
+.video-area{
+background:#444;
+color:white;
+margin-top:40px;
+padding:30px 0;
+}
+
+.video-area h2{
+width: 1100px;
+margin:auto;
+margin-bottom:20px;
+}
+
+.video{
+height: 350px;
+width: 800px;
+margin:auto;
+}
+
+.video iframe{
+width:100%;
+}
+
+
+.rodape{
+width:1100px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+padding:40px 0;
+background:#eee;
+}
+
+.coluna{
+width:30%;
+font-size:13px;
+color:#666;
+}
+
+.logo-rodape{
+width:120px;
+margin-bottom:10px;
+}
